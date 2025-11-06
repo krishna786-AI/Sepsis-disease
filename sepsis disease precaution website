@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sepsis Emergency Guide</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #d4f4d7;
+      color: #333;
+    }
+    header {
+      background-color: #2e7d32;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    nav a {
+      margin-left: 20px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      padding: 20px;
+    }
+    .section {
+      margin-bottom: 30px;
+    }
+    .section h2 {
+      color: #1b5e20;
+    }
+    .precautions li {
+      margin-bottom: 10px;
+    }
+    .contact-box {
+      background-color: #a5d6a7;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .ambulance-button {
+      display: inline-block;
+      background-color: #388e3c;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sepsis Emergency Help</h1>
+    <nav>
+      <a href="#">Login</a>
+      <a href="#">Medicine</a>
+      <a href="#">Sign Up</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="section">
+      <h2>What is Sepsis?</h2>
+      <p>
+        Sepsis is a life-threatening condition that arises when the body's response to infection causes injury to its own tissues and organs. It can lead to shock, multiple organ failure, and death, especially if not recognized early and treated promptly. Common causes include bacterial infections, pneumonia, urinary tract infections, and abdominal infections. Symptoms may include fever, rapid heart rate, confusion, difficulty breathing, and low blood pressure. Immediate medical attention is critical.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Precautions Before Reaching the Hospital</h2>
+      <ul class="precautions">
+        <li>✅ Keep the patient lying down and calm.</li>
+        <li>✅ Monitor breathing and pulse regularly.</li>
+        <li>✅ Avoid giving food or drink unless advised by a doctor.</li>
+        <li>✅ Note any symptoms like fever, rash, or confusion.</li>
+        <li>✅ Prepare medical history or recent prescriptions if available.</li>
+        <li>✅ Call for an ambulance immediately if symptoms worsen.</li>
+        <li>✅ Inform the hospital about suspected sepsis before arrival.</li>
+      </ul>
+    </div>
+
+    <div class="section contact-box">
+      <h2>Emergency Contact</h2>
+      <p><strong>Ambulance:</strong> <a class="ambulance-button" href="tel:108">Call 108</a></p>
+      <p><strong>Expert Doctor:</strong> Dr. Ramesh Patil</p>
+      <p><strong>Contact:</strong> <a href="tel:+919876543210">+91 98765 43210</a></p>
+      <p><strong>Hospital:</strong> Lifeline Multispeciality Hospital, Nashik</p>
+    </div>
+  </div>
+</body>
+</html>
